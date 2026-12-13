@@ -153,7 +153,7 @@ Public Function getSettings(MyDir As String, ByRef INFO As infoLAMA)
         If InStr(A(i), "PRETAGLIO") <> 0 Then
             INFO.Pretaglio = CBool(extractAfter(A(i), "PRETAGLIO = "))
         ElseIf InStr(A(i), "OFF") <> 0 Then
-            INFO.Offset = CDbl(Replace(extractAfter(A(i), "OFF = "), ".", ","))
+            INFO.Offset = str2dou(extractAfter(A(i), "OFF = "))
         End If
     Next
 End Function
