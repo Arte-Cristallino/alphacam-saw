@@ -1,0 +1,11 @@
+form impostazioni  (descrizione generata da 'acam esporta': non si modifica, il disegno del form resta nel .arb)
+  Caption = LAMA
+  Width = 150
+  Height = 147.75
+  Frame1  (IOptionFrame) dentro impostazioni  caption='Squadratura'  pos 6,6 dim 126x108
+  Label97  (ILabelControl) dentro Frame1  caption='OFFSET:'  pos 6,42 dim 48x18
+  Squadra_Offset  (IMdcText) dentro Frame1  pos 72,42 dim 36x16
+  Label98  (ILabelControl) dentro Frame1  caption='PRETAGLIO:'  pos 6,12 dim 72x18
+  Squadra_Pretaglio  (IMdcCheckBox) dentro Frame1  pos 72,12 dim 18x17
+  SALVA  (ICommandButton) dentro Frame1  caption='SALVA'  pos 66,66 dim 48x24
+  VAI  (ICommandButton) dentro Frame1  caption='VAI'  pos 12,66 dim 36x24
